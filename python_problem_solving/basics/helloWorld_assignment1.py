@@ -1,0 +1,6 @@
+print("Hello World")
+print("Saina Mary Satheesh")
+print("Ajeenkya D.Y Patil University")
+print("CSE")
+print("AI Engineer")
+print("Python Programmung for Cloud & Gen AI")

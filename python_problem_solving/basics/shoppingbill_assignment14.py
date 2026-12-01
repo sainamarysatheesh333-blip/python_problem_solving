@@ -1,0 +1,11 @@
+name = input("Enter item name:")
+quantity = int(input("Enter quantity"))
+price = float(input("Enter the price"))
+total = float(quantity*price)
+
+print("Shopping Bill")
+print("Name:", name)
+print("Price:", price)
+print("Quantity:", quantity)
+print("Total cost:", total)
+print("Thanks for shopping")
